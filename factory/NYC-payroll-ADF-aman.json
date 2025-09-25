@@ -1,0 +1,9 @@
+{
+	"name": "NYC-payroll-ADF-aman",
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2690ee30-8aba-4790-a056-6546d4eb9281",
+		"tenantId": "27282fdd-4c0b-4dfb-ba91-228cd83fdf71"
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"name": "NYC_pipelineTrigger",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Stopped",
+		"pipelines": [],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Minute",
+				"interval": 2,
+				"startTime": "2025-09-25T15:59:00",
+				"endTime": "2025-09-26T16:55:00",
+				"timeZone": "India Standard Time"
+			}
+		}
+	}
+}

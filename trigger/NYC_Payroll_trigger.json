@@ -1,0 +1,25 @@
+{
+	"name": "NYC_Payroll_trigger",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "NYC_pipeline",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Minute",
+				"interval": 2,
+				"startTime": "2025-09-25T16:00:00",
+				"endTime": "2025-09-25T16:06:00",
+				"timeZone": "India Standard Time"
+			}
+		}
+	}
+}
